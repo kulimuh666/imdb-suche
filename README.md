@@ -24,7 +24,7 @@ Neben der EXE/DLL liegt **`imdb-settings.json`**. Sie wird bei jeder Suche neu g
 
 ```json
 {
-  "separators": [".", "_"],
+  "separators": [".", "_", "("],
   "cutAtParen": true,
   "extensions": ["mkv", "mp4", "avi", "mov", "wmv", "flv", "webm", "m4v", "mpg", "mpeg", "ts", "m2ts", "vob", "divx", "srt", "sub", "ass", "idx", "nfo", "txt", "jpg", "jpeg", "png"]
 }
@@ -32,7 +32,7 @@ Neben der EXE/DLL liegt **`imdb-settings.json`**. Sie wird bei jeder Suche neu g
 
 | Schlüssel | Bedeutung |
 |---|---|
-| `separators` | Zeichenfolgen, die im Dateinamen zu Leerzeichen werden (z. B. `"-"` oder `"_"`) |
+| `separators` | Zeichenfolgen, die im Dateinamen zu Leerzeichen werden (Standard: `.`, `_` und `(`) |
 | `cutAtParen` | `true`: alles ab der ersten `(` wird abgeschnitten (`(1080p BluRay)` etc.) |
 | `extensions` | Endungen, die als Dateiendung erkannt und entfernt werden |
 

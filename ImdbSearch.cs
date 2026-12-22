@@ -6,14 +6,14 @@ using System.Text.RegularExpressions;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("ImdbSearch")]
-[assembly: AssemblyVersion("1.1.1")]
-[assembly: AssemblyFileVersion("1.1.1")]
+[assembly: AssemblyVersion("1.1.2")]
+[assembly: AssemblyFileVersion("1.1.2")]
 
 // Einstellungen aus imdb-settings.json (neben der EXE). Fehlt die Datei oder
 // ist sie fehlerhaft, gelten die eingebauten Standardwerte.
 internal static class Settings
 {
-    internal static string[] Separators = { ".", "_" };
+    internal static string[] Separators = { ".", "_", "(" };
     internal static bool CutAtParen = true;
     internal static string[] Extensions = null; // null = eingebaute Liste
 

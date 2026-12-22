@@ -10,8 +10,8 @@ using System.Text.RegularExpressions;
 // Einstellungen: imdb-settings.json neben der DLL (Separators, cutAtParen, extensions).
 
 [assembly: AssemblyTitle("ImdbShell")]
-[assembly: AssemblyVersion("1.1.0")]
-[assembly: AssemblyFileVersion("1.1.0")]
+[assembly: AssemblyVersion("1.1.1")]
+[assembly: AssemblyFileVersion("1.1.1")]
 
 // Einstellungen aus imdb-settings.json (neben der DLL). Fehlt die Datei oder
 // ist sie fehlerhaft, gelten die eingebauten Standardwerte.

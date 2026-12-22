@@ -6,8 +6,8 @@ using System.Text.RegularExpressions;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("ImdbSearch")]
-[assembly: AssemblyVersion("1.1.0")]
-[assembly: AssemblyFileVersion("1.1.0")]
+[assembly: AssemblyVersion("1.1.1")]
+[assembly: AssemblyFileVersion("1.1.1")]
 
 // Einstellungen aus imdb-settings.json (neben der EXE). Fehlt die Datei oder
 // ist sie fehlerhaft, gelten die eingebauten Standardwerte.
